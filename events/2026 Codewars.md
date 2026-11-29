@@ -1,6 +1,6 @@
 今天和同學一起去台北比  Codewars 比賽
 
-![隊牌](images/Codewar.png "這是我們隊五的隊牌以及隊名 Traceback")
+![隊牌](image/Codewar.png "這是我們隊五的隊牌以及隊名 Traceback")
 
 
 ## 活動過程
