@@ -1,11 +1,11 @@
 [
   {
-    "slug": "sample-event",
-    "title": "（範例）某某比賽",
-    "date": "2026-11-15",
+    "slug": "2026 Codewars",
+    "title": "2026 CodeWars",
+    "date": "2026-11-29",
     "tags": ["比賽"],
-    "place": "某個地方",
+    "place": "台北文創 14F",
     "result": "參加",
-    "summary": "範例活動，確認格式沒問題後可以刪掉。"
+    "summary": "和同學一起比競賽程式"
   }
 ]
