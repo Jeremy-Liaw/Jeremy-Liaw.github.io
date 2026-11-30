@@ -28,7 +28,7 @@ C:\msys64\ucrt64\bin
 2. 搜尋 C/C++，找到 Microsoft 官方推出的 C/C++ 套件並點擊 Install。
 3. （選用，適合單檔快速執行）搜尋 Code Runner 並點擊 Install。
 
-接下來，你只要在 VScode 中新增一個 CPP 檔案，按下 Run，就能執行了
+接下來，你只要在 VScode 中新增一個 CPP 檔案，按下 Run，就能執行了<br>
 這邊提供給大家的測試程式：
 ```cpp
 #include <iostream>
